@@ -1,0 +1,3170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MyDay//Schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:My Day schedule
+BEGIN:VEVENT
+UID:myday-wake-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T110000
+DTEND:20261227T110100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Wake up
+DESCRIPTION:Alarm goes off at 11:00. Get up right away: no snooze\, no ph
+ one in bed.\n\n1. Turn off the alarm and sit up on the edge of the bed\n
+ 2. Feet on the floor\, stand up and reach both arms to the ceiling for 3
+  deep breaths\n3. Open the blinds: daylight wakes your brain up faster\n
+ 4. Drink a full glass of water\n5. Make your bed (30 seconds\, it starts
+  the day with a win)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wake up
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wake up
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-ready-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T110100
+DTEND:20261227T111100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Get ready for the day
+DESCRIPTION:Stretch\, get dressed\, and set out everything for your waves
+  and shower.\n\n1. 2-minute wake-up stretch: overhead reach\, toe touch\
+ , side bends (follow the animation)\n2. Get dressed in what you laid out
+  (or pick it now)\n3. Grab your wave kit: brush\, durag\, pomade\n4. Put
+  a clean towel in the bathroom\n5. Check today's workout and breakfast s
+ o you know the plan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Get ready for the day
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Get ready for the day
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Get ready for the day
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-teeth-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T111100
+DTEND:20261227T111900
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Brush teeth
+DESCRIPTION:2 full minutes of brushing\, then floss\, tongue and face.\n\
+ n1. Pea-sized fluoride toothpaste\, soft brush tilted 45° toward the gum
+ s\n2. Top right teeth: small gentle circles\, outsides\, insides and che
+ wing tops (30 sec)\n3. Top left teeth (30 sec)\n4. Bottom left teeth (30
+  sec)\n5. Bottom right teeth (30 sec)\n6. Brush your tongue back to fron
+ t\n7. Floss between every tooth: hug each side in a C shape\n8. Spit (do
+ n't rinse with water right away so the fluoride keeps working)\n9. Wash 
+ your face with cool water
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Brush teeth
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Brush teeth
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Brush teeth
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shower-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T111900
+DTEND:20261227T114500
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Shower & waves (Shower + wave brushing)
+DESCRIPTION:Regular shower with your durag on to protect your waves\, the
+ n a full brushing session.\n\n1. Put your durag on before getting in so 
+ the waves stay pressed and dry\n2. Water warm\, not hot\n3. Wash your bo
+ dy top to bottom: face\, neck\, arms\, armpits\, chest\, back\, legs\, f
+ eet\n4. Rinse completely and dry off with the towel\n5. Take the durag o
+ ff. Rub a small dab of pomade into your palms and work it into your hair
+  following the pattern\n6. Brush 7–10 minutes: crown forward on top\, cr
+ own down-and-forward on the sides. Short firm strokes\, one section at a
+  time\n7. Finish with the soft brush for 1 minute to smooth everything\n
+ 8. Durag back on and tie it (see the diagram)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Shower & waves
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Shower & waves
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Shower & waves
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-breakfast-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T114500
+DTEND:20261227T120100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Breakfast (French Toast Stack)
+DESCRIPTION:Cook today's breakfast (or make your own) and log it in the F
+ uel tab.\n\nA different breakfast every day: open My Day for today's rec
+ ipe\, or make the banana smoothie backup.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Breakfast
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Breakfast
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Breakfast
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech1-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T120100
+DTEND:20261227T141000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Tech time #1
+DESCRIPTION:Games\, videos\, phone\, computer: your choice. 2 hours 9 min
+ utes.\n\n1. Every 20 minutes\, look at something 20 feet away for 20 sec
+ onds (saves your eyes)\n2. Sit up straight\; screen at eye level\n3. Kee
+ p a water bottle next to you\n4. Eat a small snack around 1:30 (fruit\, 
+ granola bar) so you have energy for the workout\n5. At 2:05 save and wra
+ p up so you are not late
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work1-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T141000
+DTEND:20261227T150100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Workout #1
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #1
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #1
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shake-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T150100
+DTEND:20261227T151100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Protein shake (Peanut Butter Banana Shake)
+DESCRIPTION:Recovery shake: Peanut Butter Banana Shake. Drink it within 3
+ 0 minutes of your workout.\n\n1. Pour the milk into the blender first (i
+ t blends smoother)\n2. Add the banana (break it in half)\, peanut butter
+ \, whey and ice\n3. Lid on tight\, blend 30–45 seconds\n4. Pour\, drink\
+ , then rinse the blender right away\n5. Log it in the Fuel tab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Protein shake
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Protein shake
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Protein shake
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-chill1-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T151100
+DTEND:20261227T171000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Chill time
+DESCRIPTION:No tech except your phone. Get outside\, move around\, do som
+ ething with your hands.\n\n1. Relax and drink water. You already had you
+ r shake\, so have a snack only if you are hungry\n2. Ideas: shoot hoops\
+ , ride a bike\, walk the neighborhood\, read\, draw\, build something\, 
+ help around the house\, hang with family or friends\n3. Phone is allowed
+ : text friends\, music\, but try not to scroll the whole time\n4. Get so
+ me sunlight for at least 20 minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech2-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T171000
+DTEND:20261227T191100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Tech time #2
+DESCRIPTION:Second round of screens. 2 hours.\n\n1. Same eye rule: every 
+ 20 minutes\, look 20 feet away for 20 seconds\n2. Posture check and wate
+ r\n3. At 7:05 start wrapping up: tell your friends you're getting off
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #2
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-dinner-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T191100
+DTEND:20261227T210100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Chill time & dinner
+DESCRIPTION:No tech except TV. Phone goes away (charge it in another room
+ ).\n\n1. Put your phone on the charger in another room\n2. Help with din
+ ner: set the table\, cook\, or clean up\n3. Eat a full plate: protein (c
+ hicken\, beef\, fish\, beans)\, carbs (rice\, pasta\, potatoes)\, and ve
+ getables\n4. Log dinner in the Fuel tab\n5. TV is fine: watch a show or 
+ a game with family\n6. Drink water\; stop eating heavy food about 30 min
+ utes before workout #2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time & dinner
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time & dinner
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Chill time & dinner
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work2-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T210100
+DTEND:20261227T220100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Workout #2
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #2
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #2
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-hygiene-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T220100
+DTEND:20261227T225600
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Night hygiene
+DESCRIPTION:Same routine as the morning: shower\, teeth\, waves\, durag. 
+ No need to shampoo again at night.\n\n1. Durag on\, shower: wash your bo
+ dy top to bottom (sweaty from the workout!)\n2. Brush teeth 2 minutes: 3
+ 0 seconds per section\, 45° toward the gums\n3. Floss and brush your ton
+ gue\n4. Wash your face\n5. Lotion on dry skin (elbows\, knees\, face)\n6
+ . Wave session: pomade dab\, brush 10 minutes in your 180 pattern\n7. Du
+ rag on\, tied snug\, for sleep\n8. Lay out tomorrow's clothes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Night hygiene
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Night hygiene
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Night hygiene
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-winddown-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T225600
+DTEND:20261227T230000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Wind down
+DESCRIPTION:Lights low\, phone away\, slow breathing.\n\n1. Phone on the 
+ charger away from the bed\n2. Lights low\, room cool\n3. Box breathing: 
+ in 4 seconds\, hold 4\, out 4\, hold 4. Repeat 6 times\n4. Check your da
+ ily recap
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wind down
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wind down
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Wind down
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-sleep-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T230000
+DTEND:20261227T230100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Sleep
+DESCRIPTION:Lights out at 11:00. Durag on. See you at 11 AM.\n\n1. Lights
+  off\n2. Durag on\n3. No phone in bed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Sleep
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Sleep
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-showerout-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T112800
+DTEND:20261227T112900
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Alarm: Get out of the shower
+DESCRIPTION:Dry off. Waves and durag next\, then breakfast at 11:45.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get out of the shower
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover1-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T140900
+DTEND:20261227T141000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Alarm: Tech time is over
+DESCRIPTION:Save your game and put it down. Workout #1 starts at 2:10.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover2-0@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261227T191000
+DTEND:20261227T191100
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Alarm: Tech time #2 is over
+DESCRIPTION:Phone on the charger in another room. Dinner and chill time n
+ ow.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time #2 is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-wake-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T110000
+DTEND:20261221T110100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Wake up
+DESCRIPTION:Alarm goes off at 11:00. Get up right away: no snooze\, no ph
+ one in bed.\n\n1. Turn off the alarm and sit up on the edge of the bed\n
+ 2. Feet on the floor\, stand up and reach both arms to the ceiling for 3
+  deep breaths\n3. Open the blinds: daylight wakes your brain up faster\n
+ 4. Drink a full glass of water\n5. Make your bed (30 seconds\, it starts
+  the day with a win)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wake up
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wake up
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-ready-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T110100
+DTEND:20261221T111100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Get ready for the day
+DESCRIPTION:Stretch\, get dressed\, and set out everything for your waves
+  and shower.\n\n1. 2-minute wake-up stretch: overhead reach\, toe touch\
+ , side bends (follow the animation)\n2. Get dressed in what you laid out
+  (or pick it now)\n3. Grab your wave kit: brush\, durag\, pomade\, sulfa
+ te-free shampoo and conditioner (wash day!)\n4. Put a clean towel in the
+  bathroom\n5. Check today's workout and breakfast so you know the plan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Get ready for the day
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Get ready for the day
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Get ready for the day
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-teeth-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T111100
+DTEND:20261221T111900
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Brush teeth
+DESCRIPTION:2 full minutes of brushing\, then floss\, tongue and face.\n\
+ n1. Pea-sized fluoride toothpaste\, soft brush tilted 45° toward the gum
+ s\n2. Top right teeth: small gentle circles\, outsides\, insides and che
+ wing tops (30 sec)\n3. Top left teeth (30 sec)\n4. Bottom left teeth (30
+  sec)\n5. Bottom right teeth (30 sec)\n6. Brush your tongue back to fron
+ t\n7. Floss between every tooth: hug each side in a C shape\n8. Spit (do
+ n't rinse with water right away so the fluoride keeps working)\n9. Wash 
+ your face with cool water
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Brush teeth
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Brush teeth
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Brush teeth
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shower-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T111900
+DTEND:20261221T114500
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Shower & waves (Wash & style day)
+DESCRIPTION:Wash & style: shampoo and condition your hair\, then brush yo
+ ur 180s while damp and lock them in with the durag.\n\n1. Water warm (no
+ t hot: hot water dries out hair and skin)\n2. Wet your hair fully. Put a
+  quarter-sized amount of sulfate-free shampoo in your hands\n3. Lather y
+ our hair and gently brush IN your wave pattern with the brush while sham
+ pooing (crown forward on top\, crown down-and-forward on the sides)\n4. 
+ Rinse completely\, then add a little conditioner\, leave it 1–2 minutes 
+ and rinse\n5. Wash your body: face\, neck\, arms\, armpits\, chest\, bac
+ k\, legs\, feet. Rinse\n6. Pat hair with the towel so it is damp\, not d
+ ripping (don't rub it messy)\n7. Rub a small dab of pomade between your 
+ palms and work it into your hair\, same direction as the pattern\n8. Bru
+ sh 5–7 minutes: short\, firm strokes\, one section at a time\, following
+  the pattern\n9. Put your durag on immediately and tie it (see the durag
+  diagram). Leave it on at least 30 minutes to "compress"
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Shower & waves
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Shower & waves
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Shower & waves
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-breakfast-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T114500
+DTEND:20261221T120100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Breakfast (French Toast Stack)
+DESCRIPTION:Cook today's breakfast (or make your own) and log it in the F
+ uel tab.\n\nA different breakfast every day: open My Day for today's rec
+ ipe\, or make the banana smoothie backup.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Breakfast
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Breakfast
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Breakfast
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech1-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T120100
+DTEND:20261221T141000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Tech time #1
+DESCRIPTION:Games\, videos\, phone\, computer: your choice. 2 hours 9 min
+ utes.\n\n1. Every 20 minutes\, look at something 20 feet away for 20 sec
+ onds (saves your eyes)\n2. Sit up straight\; screen at eye level\n3. Kee
+ p a water bottle next to you\n4. Eat a small snack around 1:30 (fruit\, 
+ granola bar) so you have energy for the workout\n5. At 2:05 save and wra
+ p up so you are not late
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work1-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T141000
+DTEND:20261221T150100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Workout #1
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #1
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #1
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shake-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T150100
+DTEND:20261221T151100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Protein shake (Chocolate Banana Oat Shake)
+DESCRIPTION:Recovery shake: Chocolate Banana Oat Shake. Drink it within 3
+ 0 minutes of your workout.\n\n1. Milk in the blender first\n2. Add oats\
+ , banana\, whey and ice\n3. Lid on\, blend 45–60 seconds so the oats get
+  smooth\n4. Drink and rinse the blender\n5. Log it in the Fuel tab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Protein shake
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Protein shake
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Protein shake
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-chill1-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T151100
+DTEND:20261221T171000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Chill time
+DESCRIPTION:No tech except your phone. Get outside\, move around\, do som
+ ething with your hands.\n\n1. Relax and drink water. You already had you
+ r shake\, so have a snack only if you are hungry\n2. Ideas: shoot hoops\
+ , ride a bike\, walk the neighborhood\, read\, draw\, build something\, 
+ help around the house\, hang with family or friends\n3. Phone is allowed
+ : text friends\, music\, but try not to scroll the whole time\n4. Get so
+ me sunlight for at least 20 minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech2-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T171000
+DTEND:20261221T191100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Tech time #2
+DESCRIPTION:Second round of screens. 2 hours.\n\n1. Same eye rule: every 
+ 20 minutes\, look 20 feet away for 20 seconds\n2. Posture check and wate
+ r\n3. At 7:05 start wrapping up: tell your friends you're getting off
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #2
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-dinner-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T191100
+DTEND:20261221T210100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Chill time & dinner
+DESCRIPTION:No tech except TV. Phone goes away (charge it in another room
+ ).\n\n1. Put your phone on the charger in another room\n2. Help with din
+ ner: set the table\, cook\, or clean up\n3. Eat a full plate: protein (c
+ hicken\, beef\, fish\, beans)\, carbs (rice\, pasta\, potatoes)\, and ve
+ getables\n4. Log dinner in the Fuel tab\n5. TV is fine: watch a show or 
+ a game with family\n6. Drink water\; stop eating heavy food about 30 min
+ utes before workout #2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time & dinner
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time & dinner
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Chill time & dinner
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work2-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T210100
+DTEND:20261221T220100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Workout #2
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #2
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #2
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-hygiene-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T220100
+DTEND:20261221T225600
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Night hygiene
+DESCRIPTION:Same routine as the morning: shower\, teeth\, waves\, durag. 
+ No need to shampoo again at night.\n\n1. Durag on\, shower: wash your bo
+ dy top to bottom (sweaty from the workout!)\n2. Brush teeth 2 minutes: 3
+ 0 seconds per section\, 45° toward the gums\n3. Floss and brush your ton
+ gue\n4. Wash your face\n5. Lotion on dry skin (elbows\, knees\, face)\n6
+ . Wave session: pomade dab\, brush 10 minutes in your 180 pattern\n7. Du
+ rag on\, tied snug\, for sleep\n8. Lay out tomorrow's clothes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Night hygiene
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Night hygiene
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Night hygiene
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-winddown-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T225600
+DTEND:20261221T230000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Wind down
+DESCRIPTION:Lights low\, phone away\, slow breathing.\n\n1. Phone on the 
+ charger away from the bed\n2. Lights low\, room cool\n3. Box breathing: 
+ in 4 seconds\, hold 4\, out 4\, hold 4. Repeat 6 times\n4. Check your da
+ ily recap
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wind down
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wind down
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Wind down
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-sleep-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T230000
+DTEND:20261221T230100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Sleep
+DESCRIPTION:Lights out at 11:00. Durag on. See you at 11 AM.\n\n1. Lights
+  off\n2. Durag on\n3. No phone in bed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Sleep
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Sleep
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-showerout-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T113100
+DTEND:20261221T113200
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Alarm: Get out of the shower
+DESCRIPTION:Dry off. Waves and durag next\, then breakfast at 11:45.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get out of the shower
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover1-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T140900
+DTEND:20261221T141000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Alarm: Tech time is over
+DESCRIPTION:Save your game and put it down. Workout #1 starts at 2:10.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover2-1@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261221T191000
+DTEND:20261221T191100
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Alarm: Tech time #2 is over
+DESCRIPTION:Phone on the charger in another room. Dinner and chill time n
+ ow.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time #2 is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-wake-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T110000
+DTEND:20261222T110100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Wake up
+DESCRIPTION:Alarm goes off at 11:00. Get up right away: no snooze\, no ph
+ one in bed.\n\n1. Turn off the alarm and sit up on the edge of the bed\n
+ 2. Feet on the floor\, stand up and reach both arms to the ceiling for 3
+  deep breaths\n3. Open the blinds: daylight wakes your brain up faster\n
+ 4. Drink a full glass of water\n5. Make your bed (30 seconds\, it starts
+  the day with a win)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wake up
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wake up
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-ready-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T110100
+DTEND:20261222T111100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Get ready for the day
+DESCRIPTION:Stretch\, get dressed\, and set out everything for your waves
+  and shower.\n\n1. 2-minute wake-up stretch: overhead reach\, toe touch\
+ , side bends (follow the animation)\n2. Get dressed in what you laid out
+  (or pick it now)\n3. Grab your wave kit: brush\, durag\, pomade\n4. Put
+  a clean towel in the bathroom\n5. Check today's workout and breakfast s
+ o you know the plan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Get ready for the day
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Get ready for the day
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Get ready for the day
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-teeth-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T111100
+DTEND:20261222T111900
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Brush teeth
+DESCRIPTION:2 full minutes of brushing\, then floss\, tongue and face.\n\
+ n1. Pea-sized fluoride toothpaste\, soft brush tilted 45° toward the gum
+ s\n2. Top right teeth: small gentle circles\, outsides\, insides and che
+ wing tops (30 sec)\n3. Top left teeth (30 sec)\n4. Bottom left teeth (30
+  sec)\n5. Bottom right teeth (30 sec)\n6. Brush your tongue back to fron
+ t\n7. Floss between every tooth: hug each side in a C shape\n8. Spit (do
+ n't rinse with water right away so the fluoride keeps working)\n9. Wash 
+ your face with cool water
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Brush teeth
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Brush teeth
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Brush teeth
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shower-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T111900
+DTEND:20261222T114500
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Shower & waves (Shower + wave brushing)
+DESCRIPTION:Regular shower with your durag on to protect your waves\, the
+ n a full brushing session.\n\n1. Put your durag on before getting in so 
+ the waves stay pressed and dry\n2. Water warm\, not hot\n3. Wash your bo
+ dy top to bottom: face\, neck\, arms\, armpits\, chest\, back\, legs\, f
+ eet\n4. Rinse completely and dry off with the towel\n5. Take the durag o
+ ff. Rub a small dab of pomade into your palms and work it into your hair
+  following the pattern\n6. Brush 7–10 minutes: crown forward on top\, cr
+ own down-and-forward on the sides. Short firm strokes\, one section at a
+  time\n7. Finish with the soft brush for 1 minute to smooth everything\n
+ 8. Durag back on and tie it (see the diagram)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Shower & waves
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Shower & waves
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Shower & waves
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-breakfast-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T114500
+DTEND:20261222T120100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Breakfast (French Toast Stack)
+DESCRIPTION:Cook today's breakfast (or make your own) and log it in the F
+ uel tab.\n\nA different breakfast every day: open My Day for today's rec
+ ipe\, or make the banana smoothie backup.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Breakfast
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Breakfast
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Breakfast
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech1-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T120100
+DTEND:20261222T141000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Tech time #1
+DESCRIPTION:Games\, videos\, phone\, computer: your choice. 2 hours 9 min
+ utes.\n\n1. Every 20 minutes\, look at something 20 feet away for 20 sec
+ onds (saves your eyes)\n2. Sit up straight\; screen at eye level\n3. Kee
+ p a water bottle next to you\n4. Eat a small snack around 1:30 (fruit\, 
+ granola bar) so you have energy for the workout\n5. At 2:05 save and wra
+ p up so you are not late
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work1-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T141000
+DTEND:20261222T150100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Workout #1
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #1
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #1
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shake-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T150100
+DTEND:20261222T151100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Protein shake (Berry Banana Shake)
+DESCRIPTION:Recovery shake: Berry Banana Shake. Drink it within 30 minute
+ s of your workout.\n\n1. Milk and yogurt in the blender\n2. Add banana\,
+  berries and whey\n3. Lid on\, blend 45 seconds\n4. Drink and rinse the 
+ blender\n5. Log it in the Fuel tab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Protein shake
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Protein shake
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Protein shake
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-chill1-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T151100
+DTEND:20261222T171000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Chill time
+DESCRIPTION:No tech except your phone. Get outside\, move around\, do som
+ ething with your hands.\n\n1. Relax and drink water. You already had you
+ r shake\, so have a snack only if you are hungry\n2. Ideas: shoot hoops\
+ , ride a bike\, walk the neighborhood\, read\, draw\, build something\, 
+ help around the house\, hang with family or friends\n3. Phone is allowed
+ : text friends\, music\, but try not to scroll the whole time\n4. Get so
+ me sunlight for at least 20 minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech2-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T171000
+DTEND:20261222T191100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Tech time #2
+DESCRIPTION:Second round of screens. 2 hours.\n\n1. Same eye rule: every 
+ 20 minutes\, look 20 feet away for 20 seconds\n2. Posture check and wate
+ r\n3. At 7:05 start wrapping up: tell your friends you're getting off
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #2
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-dinner-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T191100
+DTEND:20261222T210100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Chill time & dinner
+DESCRIPTION:No tech except TV. Phone goes away (charge it in another room
+ ).\n\n1. Put your phone on the charger in another room\n2. Help with din
+ ner: set the table\, cook\, or clean up\n3. Eat a full plate: protein (c
+ hicken\, beef\, fish\, beans)\, carbs (rice\, pasta\, potatoes)\, and ve
+ getables\n4. Log dinner in the Fuel tab\n5. TV is fine: watch a show or 
+ a game with family\n6. Drink water\; stop eating heavy food about 30 min
+ utes before workout #2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time & dinner
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time & dinner
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Chill time & dinner
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work2-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T210100
+DTEND:20261222T220100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Workout #2
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #2
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #2
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-hygiene-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T220100
+DTEND:20261222T225600
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Night hygiene
+DESCRIPTION:Same routine as the morning: shower\, teeth\, waves\, durag. 
+ No need to shampoo again at night.\n\n1. Durag on\, shower: wash your bo
+ dy top to bottom (sweaty from the workout!)\n2. Brush teeth 2 minutes: 3
+ 0 seconds per section\, 45° toward the gums\n3. Floss and brush your ton
+ gue\n4. Wash your face\n5. Lotion on dry skin (elbows\, knees\, face)\n6
+ . Wave session: pomade dab\, brush 10 minutes in your 180 pattern\n7. Du
+ rag on\, tied snug\, for sleep\n8. Lay out tomorrow's clothes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Night hygiene
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Night hygiene
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Night hygiene
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-winddown-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T225600
+DTEND:20261222T230000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Wind down
+DESCRIPTION:Lights low\, phone away\, slow breathing.\n\n1. Phone on the 
+ charger away from the bed\n2. Lights low\, room cool\n3. Box breathing: 
+ in 4 seconds\, hold 4\, out 4\, hold 4. Repeat 6 times\n4. Check your da
+ ily recap
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wind down
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wind down
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Wind down
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-sleep-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T230000
+DTEND:20261222T230100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Sleep
+DESCRIPTION:Lights out at 11:00. Durag on. See you at 11 AM.\n\n1. Lights
+  off\n2. Durag on\n3. No phone in bed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Sleep
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Sleep
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-showerout-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T112800
+DTEND:20261222T112900
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Alarm: Get out of the shower
+DESCRIPTION:Dry off. Waves and durag next\, then breakfast at 11:45.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get out of the shower
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover1-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T140900
+DTEND:20261222T141000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Alarm: Tech time is over
+DESCRIPTION:Save your game and put it down. Workout #1 starts at 2:10.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover2-2@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261222T191000
+DTEND:20261222T191100
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Alarm: Tech time #2 is over
+DESCRIPTION:Phone on the charger in another room. Dinner and chill time n
+ ow.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time #2 is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-wake-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T110000
+DTEND:20261223T110100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Wake up
+DESCRIPTION:Alarm goes off at 11:00. Get up right away: no snooze\, no ph
+ one in bed.\n\n1. Turn off the alarm and sit up on the edge of the bed\n
+ 2. Feet on the floor\, stand up and reach both arms to the ceiling for 3
+  deep breaths\n3. Open the blinds: daylight wakes your brain up faster\n
+ 4. Drink a full glass of water\n5. Make your bed (30 seconds\, it starts
+  the day with a win)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wake up
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wake up
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-ready-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T110100
+DTEND:20261223T111100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Get ready for the day
+DESCRIPTION:Stretch\, get dressed\, and set out everything for your waves
+  and shower.\n\n1. 2-minute wake-up stretch: overhead reach\, toe touch\
+ , side bends (follow the animation)\n2. Get dressed in what you laid out
+  (or pick it now)\n3. Grab your wave kit: brush\, durag\, pomade\, sulfa
+ te-free shampoo and conditioner (wash day!)\n4. Put a clean towel in the
+  bathroom\n5. Check today's workout and breakfast so you know the plan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Get ready for the day
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Get ready for the day
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Get ready for the day
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-teeth-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T111100
+DTEND:20261223T111900
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Brush teeth
+DESCRIPTION:2 full minutes of brushing\, then floss\, tongue and face.\n\
+ n1. Pea-sized fluoride toothpaste\, soft brush tilted 45° toward the gum
+ s\n2. Top right teeth: small gentle circles\, outsides\, insides and che
+ wing tops (30 sec)\n3. Top left teeth (30 sec)\n4. Bottom left teeth (30
+  sec)\n5. Bottom right teeth (30 sec)\n6. Brush your tongue back to fron
+ t\n7. Floss between every tooth: hug each side in a C shape\n8. Spit (do
+ n't rinse with water right away so the fluoride keeps working)\n9. Wash 
+ your face with cool water
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Brush teeth
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Brush teeth
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Brush teeth
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shower-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T111900
+DTEND:20261223T114500
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Shower & waves (Wash & style day)
+DESCRIPTION:Wash & style: shampoo and condition your hair\, then brush yo
+ ur 180s while damp and lock them in with the durag.\n\n1. Water warm (no
+ t hot: hot water dries out hair and skin)\n2. Wet your hair fully. Put a
+  quarter-sized amount of sulfate-free shampoo in your hands\n3. Lather y
+ our hair and gently brush IN your wave pattern with the brush while sham
+ pooing (crown forward on top\, crown down-and-forward on the sides)\n4. 
+ Rinse completely\, then add a little conditioner\, leave it 1–2 minutes 
+ and rinse\n5. Wash your body: face\, neck\, arms\, armpits\, chest\, bac
+ k\, legs\, feet. Rinse\n6. Pat hair with the towel so it is damp\, not d
+ ripping (don't rub it messy)\n7. Rub a small dab of pomade between your 
+ palms and work it into your hair\, same direction as the pattern\n8. Bru
+ sh 5–7 minutes: short\, firm strokes\, one section at a time\, following
+  the pattern\n9. Put your durag on immediately and tie it (see the durag
+  diagram). Leave it on at least 30 minutes to "compress"
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Shower & waves
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Shower & waves
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Shower & waves
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-breakfast-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T114500
+DTEND:20261223T120100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Breakfast (French Toast Stack)
+DESCRIPTION:Cook today's breakfast (or make your own) and log it in the F
+ uel tab.\n\nA different breakfast every day: open My Day for today's rec
+ ipe\, or make the banana smoothie backup.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Breakfast
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Breakfast
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Breakfast
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech1-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T120100
+DTEND:20261223T141000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Tech time #1
+DESCRIPTION:Games\, videos\, phone\, computer: your choice. 2 hours 9 min
+ utes.\n\n1. Every 20 minutes\, look at something 20 feet away for 20 sec
+ onds (saves your eyes)\n2. Sit up straight\; screen at eye level\n3. Kee
+ p a water bottle next to you\n4. Eat a small snack around 1:30 (fruit\, 
+ granola bar) so you have energy for the workout\n5. At 2:05 save and wra
+ p up so you are not late
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work1-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T141000
+DTEND:20261223T150100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Workout #1
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #1
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #1
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shake-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T150100
+DTEND:20261223T151100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Protein shake (Quick Shaker Bottle)
+DESCRIPTION:Recovery shake: Quick Shaker Bottle. Drink it within 30 minut
+ es of your workout.\n\n1. Milk in the shaker bottle first\, then the whe
+ y\n2. Lid on and click it shut\n3. Shake hard for 20 seconds\n4. Drink i
+ t with the banana\n5. Log it in the Fuel tab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Protein shake
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Protein shake
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Protein shake
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-chill1-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T151100
+DTEND:20261223T171000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Chill time
+DESCRIPTION:No tech except your phone. Get outside\, move around\, do som
+ ething with your hands.\n\n1. Relax and drink water. You already had you
+ r shake\, so have a snack only if you are hungry\n2. Ideas: shoot hoops\
+ , ride a bike\, walk the neighborhood\, read\, draw\, build something\, 
+ help around the house\, hang with family or friends\n3. Phone is allowed
+ : text friends\, music\, but try not to scroll the whole time\n4. Get so
+ me sunlight for at least 20 minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech2-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T171000
+DTEND:20261223T191100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Tech time #2
+DESCRIPTION:Second round of screens. 2 hours.\n\n1. Same eye rule: every 
+ 20 minutes\, look 20 feet away for 20 seconds\n2. Posture check and wate
+ r\n3. At 7:05 start wrapping up: tell your friends you're getting off
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #2
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-dinner-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T191100
+DTEND:20261223T210100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Chill time & dinner
+DESCRIPTION:No tech except TV. Phone goes away (charge it in another room
+ ).\n\n1. Put your phone on the charger in another room\n2. Help with din
+ ner: set the table\, cook\, or clean up\n3. Eat a full plate: protein (c
+ hicken\, beef\, fish\, beans)\, carbs (rice\, pasta\, potatoes)\, and ve
+ getables\n4. Log dinner in the Fuel tab\n5. TV is fine: watch a show or 
+ a game with family\n6. Drink water\; stop eating heavy food about 30 min
+ utes before workout #2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time & dinner
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time & dinner
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Chill time & dinner
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work2-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T210100
+DTEND:20261223T220100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Workout #2
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #2
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #2
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-hygiene-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T220100
+DTEND:20261223T225600
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Night hygiene
+DESCRIPTION:Same routine as the morning: shower\, teeth\, waves\, durag. 
+ No need to shampoo again at night.\n\n1. Durag on\, shower: wash your bo
+ dy top to bottom (sweaty from the workout!)\n2. Brush teeth 2 minutes: 3
+ 0 seconds per section\, 45° toward the gums\n3. Floss and brush your ton
+ gue\n4. Wash your face\n5. Lotion on dry skin (elbows\, knees\, face)\n6
+ . Wave session: pomade dab\, brush 10 minutes in your 180 pattern\n7. Du
+ rag on\, tied snug\, for sleep\n8. Lay out tomorrow's clothes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Night hygiene
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Night hygiene
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Night hygiene
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-winddown-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T225600
+DTEND:20261223T230000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Wind down
+DESCRIPTION:Lights low\, phone away\, slow breathing.\n\n1. Phone on the 
+ charger away from the bed\n2. Lights low\, room cool\n3. Box breathing: 
+ in 4 seconds\, hold 4\, out 4\, hold 4. Repeat 6 times\n4. Check your da
+ ily recap
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wind down
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wind down
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Wind down
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-sleep-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T230000
+DTEND:20261223T230100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Sleep
+DESCRIPTION:Lights out at 11:00. Durag on. See you at 11 AM.\n\n1. Lights
+  off\n2. Durag on\n3. No phone in bed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Sleep
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Sleep
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-showerout-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T113100
+DTEND:20261223T113200
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Alarm: Get out of the shower
+DESCRIPTION:Dry off. Waves and durag next\, then breakfast at 11:45.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get out of the shower
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover1-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T140900
+DTEND:20261223T141000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Alarm: Tech time is over
+DESCRIPTION:Save your game and put it down. Workout #1 starts at 2:10.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover2-3@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261223T191000
+DTEND:20261223T191100
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Alarm: Tech time #2 is over
+DESCRIPTION:Phone on the charger in another room. Dinner and chill time n
+ ow.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time #2 is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-wake-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T110000
+DTEND:20261224T110100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Wake up
+DESCRIPTION:Alarm goes off at 11:00. Get up right away: no snooze\, no ph
+ one in bed.\n\n1. Turn off the alarm and sit up on the edge of the bed\n
+ 2. Feet on the floor\, stand up and reach both arms to the ceiling for 3
+  deep breaths\n3. Open the blinds: daylight wakes your brain up faster\n
+ 4. Drink a full glass of water\n5. Make your bed (30 seconds\, it starts
+  the day with a win)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wake up
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wake up
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-ready-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T110100
+DTEND:20261224T111100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Get ready for the day
+DESCRIPTION:Stretch\, get dressed\, and set out everything for your waves
+  and shower.\n\n1. 2-minute wake-up stretch: overhead reach\, toe touch\
+ , side bends (follow the animation)\n2. Get dressed in what you laid out
+  (or pick it now)\n3. Grab your wave kit: brush\, durag\, pomade\n4. Put
+  a clean towel in the bathroom\n5. Check today's workout and breakfast s
+ o you know the plan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Get ready for the day
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Get ready for the day
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Get ready for the day
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-teeth-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T111100
+DTEND:20261224T111900
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Brush teeth
+DESCRIPTION:2 full minutes of brushing\, then floss\, tongue and face.\n\
+ n1. Pea-sized fluoride toothpaste\, soft brush tilted 45° toward the gum
+ s\n2. Top right teeth: small gentle circles\, outsides\, insides and che
+ wing tops (30 sec)\n3. Top left teeth (30 sec)\n4. Bottom left teeth (30
+  sec)\n5. Bottom right teeth (30 sec)\n6. Brush your tongue back to fron
+ t\n7. Floss between every tooth: hug each side in a C shape\n8. Spit (do
+ n't rinse with water right away so the fluoride keeps working)\n9. Wash 
+ your face with cool water
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Brush teeth
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Brush teeth
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Brush teeth
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shower-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T111900
+DTEND:20261224T114500
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Shower & waves (Shower + wave brushing)
+DESCRIPTION:Regular shower with your durag on to protect your waves\, the
+ n a full brushing session.\n\n1. Put your durag on before getting in so 
+ the waves stay pressed and dry\n2. Water warm\, not hot\n3. Wash your bo
+ dy top to bottom: face\, neck\, arms\, armpits\, chest\, back\, legs\, f
+ eet\n4. Rinse completely and dry off with the towel\n5. Take the durag o
+ ff. Rub a small dab of pomade into your palms and work it into your hair
+  following the pattern\n6. Brush 7–10 minutes: crown forward on top\, cr
+ own down-and-forward on the sides. Short firm strokes\, one section at a
+  time\n7. Finish with the soft brush for 1 minute to smooth everything\n
+ 8. Durag back on and tie it (see the diagram)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Shower & waves
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Shower & waves
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Shower & waves
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-breakfast-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T114500
+DTEND:20261224T120100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Breakfast (French Toast Stack)
+DESCRIPTION:Cook today's breakfast (or make your own) and log it in the F
+ uel tab.\n\nA different breakfast every day: open My Day for today's rec
+ ipe\, or make the banana smoothie backup.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Breakfast
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Breakfast
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Breakfast
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech1-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T120100
+DTEND:20261224T141000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Tech time #1
+DESCRIPTION:Games\, videos\, phone\, computer: your choice. 2 hours 9 min
+ utes.\n\n1. Every 20 minutes\, look at something 20 feet away for 20 sec
+ onds (saves your eyes)\n2. Sit up straight\; screen at eye level\n3. Kee
+ p a water bottle next to you\n4. Eat a small snack around 1:30 (fruit\, 
+ granola bar) so you have energy for the workout\n5. At 2:05 save and wra
+ p up so you are not late
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work1-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T141000
+DTEND:20261224T150100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Workout #1
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #1
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #1
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shake-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T150100
+DTEND:20261224T151100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Protein shake (Peanut Butter Banana Shake)
+DESCRIPTION:Recovery shake: Peanut Butter Banana Shake. Drink it within 3
+ 0 minutes of your workout.\n\n1. Pour the milk into the blender first (i
+ t blends smoother)\n2. Add the banana (break it in half)\, peanut butter
+ \, whey and ice\n3. Lid on tight\, blend 30–45 seconds\n4. Pour\, drink\
+ , then rinse the blender right away\n5. Log it in the Fuel tab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Protein shake
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Protein shake
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Protein shake
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-chill1-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T151100
+DTEND:20261224T171000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Chill time
+DESCRIPTION:No tech except your phone. Get outside\, move around\, do som
+ ething with your hands.\n\n1. Relax and drink water. You already had you
+ r shake\, so have a snack only if you are hungry\n2. Ideas: shoot hoops\
+ , ride a bike\, walk the neighborhood\, read\, draw\, build something\, 
+ help around the house\, hang with family or friends\n3. Phone is allowed
+ : text friends\, music\, but try not to scroll the whole time\n4. Get so
+ me sunlight for at least 20 minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech2-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T171000
+DTEND:20261224T191100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Tech time #2
+DESCRIPTION:Second round of screens. 2 hours.\n\n1. Same eye rule: every 
+ 20 minutes\, look 20 feet away for 20 seconds\n2. Posture check and wate
+ r\n3. At 7:05 start wrapping up: tell your friends you're getting off
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #2
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-dinner-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T191100
+DTEND:20261224T210100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Chill time & dinner
+DESCRIPTION:No tech except TV. Phone goes away (charge it in another room
+ ).\n\n1. Put your phone on the charger in another room\n2. Help with din
+ ner: set the table\, cook\, or clean up\n3. Eat a full plate: protein (c
+ hicken\, beef\, fish\, beans)\, carbs (rice\, pasta\, potatoes)\, and ve
+ getables\n4. Log dinner in the Fuel tab\n5. TV is fine: watch a show or 
+ a game with family\n6. Drink water\; stop eating heavy food about 30 min
+ utes before workout #2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time & dinner
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time & dinner
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Chill time & dinner
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work2-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T210100
+DTEND:20261224T220100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Workout #2
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #2
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #2
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-hygiene-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T220100
+DTEND:20261224T225600
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Night hygiene
+DESCRIPTION:Same routine as the morning: shower\, teeth\, waves\, durag. 
+ No need to shampoo again at night.\n\n1. Durag on\, shower: wash your bo
+ dy top to bottom (sweaty from the workout!)\n2. Brush teeth 2 minutes: 3
+ 0 seconds per section\, 45° toward the gums\n3. Floss and brush your ton
+ gue\n4. Wash your face\n5. Lotion on dry skin (elbows\, knees\, face)\n6
+ . Wave session: pomade dab\, brush 10 minutes in your 180 pattern\n7. Du
+ rag on\, tied snug\, for sleep\n8. Lay out tomorrow's clothes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Night hygiene
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Night hygiene
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Night hygiene
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-winddown-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T225600
+DTEND:20261224T230000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Wind down
+DESCRIPTION:Lights low\, phone away\, slow breathing.\n\n1. Phone on the 
+ charger away from the bed\n2. Lights low\, room cool\n3. Box breathing: 
+ in 4 seconds\, hold 4\, out 4\, hold 4. Repeat 6 times\n4. Check your da
+ ily recap
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wind down
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wind down
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Wind down
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-sleep-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T230000
+DTEND:20261224T230100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Sleep
+DESCRIPTION:Lights out at 11:00. Durag on. See you at 11 AM.\n\n1. Lights
+  off\n2. Durag on\n3. No phone in bed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Sleep
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Sleep
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-showerout-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T112800
+DTEND:20261224T112900
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Alarm: Get out of the shower
+DESCRIPTION:Dry off. Waves and durag next\, then breakfast at 11:45.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get out of the shower
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover1-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T140900
+DTEND:20261224T141000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Alarm: Tech time is over
+DESCRIPTION:Save your game and put it down. Workout #1 starts at 2:10.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover2-4@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261224T191000
+DTEND:20261224T191100
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Alarm: Tech time #2 is over
+DESCRIPTION:Phone on the charger in another room. Dinner and chill time n
+ ow.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time #2 is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-wake-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T110000
+DTEND:20261225T110100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Wake up
+DESCRIPTION:Alarm goes off at 11:00. Get up right away: no snooze\, no ph
+ one in bed.\n\n1. Turn off the alarm and sit up on the edge of the bed\n
+ 2. Feet on the floor\, stand up and reach both arms to the ceiling for 3
+  deep breaths\n3. Open the blinds: daylight wakes your brain up faster\n
+ 4. Drink a full glass of water\n5. Make your bed (30 seconds\, it starts
+  the day with a win)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wake up
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wake up
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-ready-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T110100
+DTEND:20261225T111100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Get ready for the day
+DESCRIPTION:Stretch\, get dressed\, and set out everything for your waves
+  and shower.\n\n1. 2-minute wake-up stretch: overhead reach\, toe touch\
+ , side bends (follow the animation)\n2. Get dressed in what you laid out
+  (or pick it now)\n3. Grab your wave kit: brush\, durag\, pomade\, sulfa
+ te-free shampoo and conditioner (wash day!)\n4. Put a clean towel in the
+  bathroom\n5. Check today's workout and breakfast so you know the plan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Get ready for the day
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Get ready for the day
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Get ready for the day
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-teeth-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T111100
+DTEND:20261225T111900
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Brush teeth
+DESCRIPTION:2 full minutes of brushing\, then floss\, tongue and face.\n\
+ n1. Pea-sized fluoride toothpaste\, soft brush tilted 45° toward the gum
+ s\n2. Top right teeth: small gentle circles\, outsides\, insides and che
+ wing tops (30 sec)\n3. Top left teeth (30 sec)\n4. Bottom left teeth (30
+  sec)\n5. Bottom right teeth (30 sec)\n6. Brush your tongue back to fron
+ t\n7. Floss between every tooth: hug each side in a C shape\n8. Spit (do
+ n't rinse with water right away so the fluoride keeps working)\n9. Wash 
+ your face with cool water
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Brush teeth
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Brush teeth
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Brush teeth
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shower-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T111900
+DTEND:20261225T114500
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Shower & waves (Wash & style day)
+DESCRIPTION:Wash & style: shampoo and condition your hair\, then brush yo
+ ur 180s while damp and lock them in with the durag.\n\n1. Water warm (no
+ t hot: hot water dries out hair and skin)\n2. Wet your hair fully. Put a
+  quarter-sized amount of sulfate-free shampoo in your hands\n3. Lather y
+ our hair and gently brush IN your wave pattern with the brush while sham
+ pooing (crown forward on top\, crown down-and-forward on the sides)\n4. 
+ Rinse completely\, then add a little conditioner\, leave it 1–2 minutes 
+ and rinse\n5. Wash your body: face\, neck\, arms\, armpits\, chest\, bac
+ k\, legs\, feet. Rinse\n6. Pat hair with the towel so it is damp\, not d
+ ripping (don't rub it messy)\n7. Rub a small dab of pomade between your 
+ palms and work it into your hair\, same direction as the pattern\n8. Bru
+ sh 5–7 minutes: short\, firm strokes\, one section at a time\, following
+  the pattern\n9. Put your durag on immediately and tie it (see the durag
+  diagram). Leave it on at least 30 minutes to "compress"
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Shower & waves
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Shower & waves
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Shower & waves
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-breakfast-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T114500
+DTEND:20261225T120100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Breakfast (French Toast Stack)
+DESCRIPTION:Cook today's breakfast (or make your own) and log it in the F
+ uel tab.\n\nA different breakfast every day: open My Day for today's rec
+ ipe\, or make the banana smoothie backup.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Breakfast
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Breakfast
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Breakfast
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech1-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T120100
+DTEND:20261225T141000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Tech time #1
+DESCRIPTION:Games\, videos\, phone\, computer: your choice. 2 hours 9 min
+ utes.\n\n1. Every 20 minutes\, look at something 20 feet away for 20 sec
+ onds (saves your eyes)\n2. Sit up straight\; screen at eye level\n3. Kee
+ p a water bottle next to you\n4. Eat a small snack around 1:30 (fruit\, 
+ granola bar) so you have energy for the workout\n5. At 2:05 save and wra
+ p up so you are not late
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work1-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T141000
+DTEND:20261225T150100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Workout #1
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #1
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #1
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shake-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T150100
+DTEND:20261225T151100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Protein shake (Chocolate Banana Oat Shake)
+DESCRIPTION:Recovery shake: Chocolate Banana Oat Shake. Drink it within 3
+ 0 minutes of your workout.\n\n1. Milk in the blender first\n2. Add oats\
+ , banana\, whey and ice\n3. Lid on\, blend 45–60 seconds so the oats get
+  smooth\n4. Drink and rinse the blender\n5. Log it in the Fuel tab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Protein shake
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Protein shake
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Protein shake
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-chill1-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T151100
+DTEND:20261225T171000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Chill time
+DESCRIPTION:No tech except your phone. Get outside\, move around\, do som
+ ething with your hands.\n\n1. Relax and drink water. You already had you
+ r shake\, so have a snack only if you are hungry\n2. Ideas: shoot hoops\
+ , ride a bike\, walk the neighborhood\, read\, draw\, build something\, 
+ help around the house\, hang with family or friends\n3. Phone is allowed
+ : text friends\, music\, but try not to scroll the whole time\n4. Get so
+ me sunlight for at least 20 minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech2-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T171000
+DTEND:20261225T191100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Tech time #2
+DESCRIPTION:Second round of screens. 2 hours.\n\n1. Same eye rule: every 
+ 20 minutes\, look 20 feet away for 20 seconds\n2. Posture check and wate
+ r\n3. At 7:05 start wrapping up: tell your friends you're getting off
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #2
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-dinner-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T191100
+DTEND:20261225T210100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Chill time & dinner
+DESCRIPTION:No tech except TV. Phone goes away (charge it in another room
+ ).\n\n1. Put your phone on the charger in another room\n2. Help with din
+ ner: set the table\, cook\, or clean up\n3. Eat a full plate: protein (c
+ hicken\, beef\, fish\, beans)\, carbs (rice\, pasta\, potatoes)\, and ve
+ getables\n4. Log dinner in the Fuel tab\n5. TV is fine: watch a show or 
+ a game with family\n6. Drink water\; stop eating heavy food about 30 min
+ utes before workout #2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time & dinner
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time & dinner
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Chill time & dinner
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work2-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T210100
+DTEND:20261225T220100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Workout #2
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #2
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #2
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-hygiene-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T220100
+DTEND:20261225T225600
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Night hygiene
+DESCRIPTION:Same routine as the morning: shower\, teeth\, waves\, durag. 
+ No need to shampoo again at night.\n\n1. Durag on\, shower: wash your bo
+ dy top to bottom (sweaty from the workout!)\n2. Brush teeth 2 minutes: 3
+ 0 seconds per section\, 45° toward the gums\n3. Floss and brush your ton
+ gue\n4. Wash your face\n5. Lotion on dry skin (elbows\, knees\, face)\n6
+ . Wave session: pomade dab\, brush 10 minutes in your 180 pattern\n7. Du
+ rag on\, tied snug\, for sleep\n8. Lay out tomorrow's clothes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Night hygiene
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Night hygiene
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Night hygiene
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-winddown-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T225600
+DTEND:20261225T230000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Wind down
+DESCRIPTION:Lights low\, phone away\, slow breathing.\n\n1. Phone on the 
+ charger away from the bed\n2. Lights low\, room cool\n3. Box breathing: 
+ in 4 seconds\, hold 4\, out 4\, hold 4. Repeat 6 times\n4. Check your da
+ ily recap
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wind down
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wind down
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Wind down
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-sleep-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T230000
+DTEND:20261225T230100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Sleep
+DESCRIPTION:Lights out at 11:00. Durag on. See you at 11 AM.\n\n1. Lights
+  off\n2. Durag on\n3. No phone in bed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Sleep
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Sleep
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-showerout-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T113100
+DTEND:20261225T113200
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Alarm: Get out of the shower
+DESCRIPTION:Dry off. Waves and durag next\, then breakfast at 11:45.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get out of the shower
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover1-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T140900
+DTEND:20261225T141000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Alarm: Tech time is over
+DESCRIPTION:Save your game and put it down. Workout #1 starts at 2:10.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover2-5@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261225T191000
+DTEND:20261225T191100
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Alarm: Tech time #2 is over
+DESCRIPTION:Phone on the charger in another room. Dinner and chill time n
+ ow.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time #2 is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-wake-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T110000
+DTEND:20261226T110100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Wake up
+DESCRIPTION:Alarm goes off at 11:00. Get up right away: no snooze\, no ph
+ one in bed.\n\n1. Turn off the alarm and sit up on the edge of the bed\n
+ 2. Feet on the floor\, stand up and reach both arms to the ceiling for 3
+  deep breaths\n3. Open the blinds: daylight wakes your brain up faster\n
+ 4. Drink a full glass of water\n5. Make your bed (30 seconds\, it starts
+  the day with a win)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wake up
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wake up
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-ready-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T110100
+DTEND:20261226T111100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Get ready for the day
+DESCRIPTION:Stretch\, get dressed\, and set out everything for your waves
+  and shower.\n\n1. 2-minute wake-up stretch: overhead reach\, toe touch\
+ , side bends (follow the animation)\n2. Get dressed in what you laid out
+  (or pick it now)\n3. Grab your wave kit: brush\, durag\, pomade\n4. Put
+  a clean towel in the bathroom\n5. Check today's workout and breakfast s
+ o you know the plan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Get ready for the day
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Get ready for the day
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Get ready for the day
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-teeth-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T111100
+DTEND:20261226T111900
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Brush teeth
+DESCRIPTION:2 full minutes of brushing\, then floss\, tongue and face.\n\
+ n1. Pea-sized fluoride toothpaste\, soft brush tilted 45° toward the gum
+ s\n2. Top right teeth: small gentle circles\, outsides\, insides and che
+ wing tops (30 sec)\n3. Top left teeth (30 sec)\n4. Bottom left teeth (30
+  sec)\n5. Bottom right teeth (30 sec)\n6. Brush your tongue back to fron
+ t\n7. Floss between every tooth: hug each side in a C shape\n8. Spit (do
+ n't rinse with water right away so the fluoride keeps working)\n9. Wash 
+ your face with cool water
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Brush teeth
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Brush teeth
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Brush teeth
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shower-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T111900
+DTEND:20261226T114500
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Shower & waves (Shower + wave brushing)
+DESCRIPTION:Regular shower with your durag on to protect your waves\, the
+ n a full brushing session.\n\n1. Put your durag on before getting in so 
+ the waves stay pressed and dry\n2. Water warm\, not hot\n3. Wash your bo
+ dy top to bottom: face\, neck\, arms\, armpits\, chest\, back\, legs\, f
+ eet\n4. Rinse completely and dry off with the towel\n5. Take the durag o
+ ff. Rub a small dab of pomade into your palms and work it into your hair
+  following the pattern\n6. Brush 7–10 minutes: crown forward on top\, cr
+ own down-and-forward on the sides. Short firm strokes\, one section at a
+  time\n7. Finish with the soft brush for 1 minute to smooth everything\n
+ 8. Durag back on and tie it (see the diagram)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Shower & waves
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Shower & waves
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Shower & waves
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-breakfast-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T114500
+DTEND:20261226T120100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Breakfast (French Toast Stack)
+DESCRIPTION:Cook today's breakfast (or make your own) and log it in the F
+ uel tab.\n\nA different breakfast every day: open My Day for today's rec
+ ipe\, or make the banana smoothie backup.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Breakfast
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Breakfast
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Breakfast
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech1-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T120100
+DTEND:20261226T141000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Tech time #1
+DESCRIPTION:Games\, videos\, phone\, computer: your choice. 2 hours 9 min
+ utes.\n\n1. Every 20 minutes\, look at something 20 feet away for 20 sec
+ onds (saves your eyes)\n2. Sit up straight\; screen at eye level\n3. Kee
+ p a water bottle next to you\n4. Eat a small snack around 1:30 (fruit\, 
+ granola bar) so you have energy for the workout\n5. At 2:05 save and wra
+ p up so you are not late
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work1-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T141000
+DTEND:20261226T150100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Workout #1
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #1
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #1
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #1
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-shake-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T150100
+DTEND:20261226T151100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Protein shake (Berry Banana Shake)
+DESCRIPTION:Recovery shake: Berry Banana Shake. Drink it within 30 minute
+ s of your workout.\n\n1. Milk and yogurt in the blender\n2. Add banana\,
+  berries and whey\n3. Lid on\, blend 45 seconds\n4. Drink and rinse the 
+ blender\n5. Log it in the Fuel tab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Protein shake
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Protein shake
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Protein shake
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-chill1-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T151100
+DTEND:20261226T171000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Chill time
+DESCRIPTION:No tech except your phone. Get outside\, move around\, do som
+ ething with your hands.\n\n1. Relax and drink water. You already had you
+ r shake\, so have a snack only if you are hungry\n2. Ideas: shoot hoops\
+ , ride a bike\, walk the neighborhood\, read\, draw\, build something\, 
+ help around the house\, hang with family or friends\n3. Phone is allowed
+ : text friends\, music\, but try not to scroll the whole time\n4. Get so
+ me sunlight for at least 20 minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-tech2-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T171000
+DTEND:20261226T191100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Tech time #2
+DESCRIPTION:Second round of screens. 2 hours.\n\n1. Same eye rule: every 
+ 20 minutes\, look 20 feet away for 20 seconds\n2. Posture check and wate
+ r\n3. At 7:05 start wrapping up: tell your friends you're getting off
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Tech time #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Tech time #2
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-dinner-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T191100
+DTEND:20261226T210100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Chill time & dinner
+DESCRIPTION:No tech except TV. Phone goes away (charge it in another room
+ ).\n\n1. Put your phone on the charger in another room\n2. Help with din
+ ner: set the table\, cook\, or clean up\n3. Eat a full plate: protein (c
+ hicken\, beef\, fish\, beans)\, carbs (rice\, pasta\, potatoes)\, and ve
+ getables\n4. Log dinner in the Fuel tab\n5. TV is fine: watch a show or 
+ a game with family\n6. Drink water\; stop eating heavy food about 30 min
+ utes before workout #2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Chill time & dinner
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Chill time & dinner
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Chill time & dinner
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-work2-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T210100
+DTEND:20261226T220100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Workout #2
+DESCRIPTION:Check Liftoff app.\n\n1. Check Liftoff app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Workout #2
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Workout #2
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Workout #2
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-hygiene-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T220100
+DTEND:20261226T225600
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Night hygiene
+DESCRIPTION:Same routine as the morning: shower\, teeth\, waves\, durag. 
+ No need to shampoo again at night.\n\n1. Durag on\, shower: wash your bo
+ dy top to bottom (sweaty from the workout!)\n2. Brush teeth 2 minutes: 3
+ 0 seconds per section\, 45° toward the gums\n3. Floss and brush your ton
+ gue\n4. Wash your face\n5. Lotion on dry skin (elbows\, knees\, face)\n6
+ . Wave session: pomade dab\, brush 10 minutes in your 180 pattern\n7. Du
+ rag on\, tied snug\, for sleep\n8. Lay out tomorrow's clothes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Night hygiene
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Night hygiene
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Night hygiene
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-winddown-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T225600
+DTEND:20261226T230000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Wind down
+DESCRIPTION:Lights low\, phone away\, slow breathing.\n\n1. Phone on the 
+ charger away from the bed\n2. Lights low\, room cool\n3. Box breathing: 
+ in 4 seconds\, hold 4\, out 4\, hold 4. Repeat 6 times\n4. Check your da
+ ily recap
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Wind down
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Wind down
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Due now. If not done\, this is late: Wind down
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-sleep-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T230000
+DTEND:20261226T230100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Sleep
+DESCRIPTION:Lights out at 11:00. Durag on. See you at 11 AM.\n\n1. Lights
+  off\n2. Durag on\n3. No phone in bed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 minutes: Sleep
+TRIGGER:-PT2M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Now: Sleep
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-showerout-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T112800
+DTEND:20261226T112900
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Alarm: Get out of the shower
+DESCRIPTION:Dry off. Waves and durag next\, then breakfast at 11:45.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get out of the shower
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover1-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T140900
+DTEND:20261226T141000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Alarm: Tech time is over
+DESCRIPTION:Save your game and put it down. Workout #1 starts at 2:10.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myday-alarm-techover2-6@myday
+DTSTAMP:20261221T205500Z
+DTSTART:20261226T191000
+DTEND:20261226T191100
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Alarm: Tech time #2 is over
+DESCRIPTION:Phone on the charger in another room. Dinner and chill time n
+ ow.
+BEGIN:VALARM
+ACTION:AUDIO
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tech time #2 is over
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
